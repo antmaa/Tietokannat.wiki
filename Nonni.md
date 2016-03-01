@@ -9,7 +9,7 @@ elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee.
 
 Pistäkää ok tähä perää ku ootte ees nähny
 
-*Antti:OK
-*Kimmo:_
-*Tero:_
+* Antti:OK
+* Kimmo:_
+* Tero:_
 
