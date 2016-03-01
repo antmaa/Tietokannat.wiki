@@ -4,5 +4,5 @@ Eli idwa ois tehä esitelmä jostai ER-model suunnittelutyökalusta ja tietokant
   * tuetut alustat
   * plussat ja miinukset
   * hinnoittelu
-elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee.
+elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee. ER puolella aattelin sellasia työkaluja kui: MySQL Workbench ja ER assistant
 
