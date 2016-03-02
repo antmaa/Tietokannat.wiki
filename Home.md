@@ -9,7 +9,7 @@ elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee 
 
 EDIT: 
 
-näköjään tein oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että teille jää jaettavaksi tietokanta moottorit :I
+näköjään oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että teille jää jaettavaksi tietokanta moottorit. Ku ehitte nii kesikää netistä jotkut. :I
 
 Pistäkää ok tähä perää ku ootte ees nähny
 
