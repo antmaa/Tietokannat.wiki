@@ -1,5 +1,5 @@
 Teretulemas to the Tietokannat wiki!
-Eli idwa ois tehä esitelmä jostai ER-model suunnittelutyökalusta ja tietokantamoottoresita. Kummassakin pitäs verrata kahta ohjelmaa seuraavissa kategorioissa: 
+Eli idea ois tehä esitelmä jostai ER-model suunnittelutyökalusta ja tietokantamoottoresita. Kummassakin pitäs verrata kahta ohjelmaa seuraavissa kategorioissa: 
   * soveltuvuus
   * tuetut alustat
   * plussat ja miinukset
@@ -9,7 +9,7 @@ elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee 
 
 EDIT: 
 
-näköjään oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että teille jää jaettavaksi tietokanta moottorit. Ku ehitte nii kesikää netistä jotkut. :I
+näköjään oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että teille jää jaettavaksi tietokanta moottorit. Ku ehitte nii kekksikää netistä jotkut ja jakakaa työt. :I
 
 Pistäkää ok tähä perää ku ootte ees nähny
 
