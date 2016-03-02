@@ -7,6 +7,10 @@ Eli idwa ois tehä esitelmä jostai ER-model suunnittelutyökalusta ja tietokant
 
 elikkä ite alottelin jo tota ER hommaa, vapaasti saa kertoo minkä osion tekee kummasta vaan aiheesta Er-modeleist tai moottoreist. ER puolella aattelin sellasia työkaluja kui: MySQL Workbench ja ER assistant 
 
+EDIT: 
+
+näköjään tein oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että teille jää jaettavaksi tietokanta moottorit :I
+
 Pistäkää ok tähä perää ku ootte ees nähny
 
 * Antti:OK
