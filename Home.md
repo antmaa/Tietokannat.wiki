@@ -14,5 +14,5 @@ näköjään oon kohta tehny ton ER-model suunnittelutyökalu osuuden, että tei
 Pistäkää ok tähä perää ku ootte ees nähny
 
 * Antti:OK
-* Kimmo:_
+* Kimmo:OK
 * Tero:_
