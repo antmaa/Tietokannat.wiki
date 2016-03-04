@@ -22,5 +22,7 @@ Mä tein nyt noista tietokantamoottoreista. Moottorit olivat FISin GT .M ja HSQL
 Laittakaa tähän perään ok, jos ootte nähny.
 
 * Kimmo:OK
-* Antti:_
+* Antti:OK
 * Tero:_
+
+Nice :) kattellaa viel et lähetet''nkö noi opelle vai mite. Sit seuraava ois sen olio työn suunnitelma, oon nyt ite vaihteeks kipeenä nii yritän huomenissa kattella toivottavasti paremmalla ololla
