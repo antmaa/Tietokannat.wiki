@@ -15,7 +15,7 @@ Pistäkää ok tähä perää ku ootte ees nähny
 
 * Antti:OK
 * Kimmo:OK
-* Tero:_
+* Tero:OK
 
 Mä tein nyt noista tietokantamoottoreista. Moottorit olivat FISin GT .M ja HSQLDB. Tuo moottori osuus on nyt käytännössä tehty, mutta siihen vertailuun voi vielä lisätä niitä moottoreita, jos haluaa.
 
@@ -23,6 +23,6 @@ Laittakaa tähän perään ok, jos ootte nähny.
 
 * Kimmo:OK
 * Antti:OK
-* Tero:_
+* Tero:OK
 
 Nice :) kattellaa viel et lähetet''nkö noi opelle vai mite. Sit seuraava ois sen olio työn suunnitelma, oon nyt ite vaihteeks kipeenä nii yritän huomenissa kattella toivottavasti paremmalla ololla
