@@ -47,3 +47,29 @@ constraint FK_elokuva_henkilo_avain
 );
 
 -- drop table dbo.Elokuva
+
+*********
+
+Create table dbo.Studio
+
+ (avain int identity (1,1) not null,
+
+ koodi nvarchar(1) not null,
+
+ Nimi nvarchar (10) not null,
+
+ Elokuva_avain int not null,
+
+  constraint PK_Studio_avain primary key (avain),
+
+  constraint UQ_Studio_koodi unique (koodi),
+
+  constraint UQ_Studio_Ikäraja unique (Ikäraja),
+
+  constraint FK_elokuva_elokuva_avain
+
+  foreign key (elokuva_avain) references elokuva(avain)
+
+ );
+
+ --drop table dbo.Studio
