@@ -16,8 +16,7 @@ Create table dbo.Ikäraja
 
  -- drop table dbo.Ikäraja;
 
-
-
+************
 
 Create table dbo.Elokuva
 
