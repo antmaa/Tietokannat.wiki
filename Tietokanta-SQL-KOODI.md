@@ -18,6 +18,7 @@ Create table dbo.Ikäraja
 
 
 
+
 Create table dbo.Elokuva
 
 (avain int identity (1,1) not null,
