@@ -15,3 +15,35 @@ Create table dbo.Ikäraja
  );
 
  -- drop table dbo.Ikäraja;
+
+
+
+Create table dbo.Elokuva
+
+(avain int identity (1,1) not null,
+
+Tunniste nvarchar(20) not null,
+
+Nimi nvarchar(50) not null,
+
+Valmistusaika date not null,
+
+genre_avain int not null,
+
+henkilo_avain int not null,
+
+constraint PK_elokuva_avain primary key (avain),
+
+constraint UQ_elokuva_tunniste unique (tunniste),
+
+constraint UQ_elokuva_nimi unique (nimi)
+
+constraint FK_elokuva_genre_avain
+	foreign key (genre_avain) references genre(avain),
+
+constraint FK_elokuva_henkilo_avain
+	foreign key (henkilo_avain) references henkilo(avain)
+
+);
+
+-- drop table dbo.Elokuva
