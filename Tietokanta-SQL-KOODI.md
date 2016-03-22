@@ -39,10 +39,12 @@ constraint UQ_elokuva_tunniste unique (tunniste),
 constraint UQ_elokuva_nimi unique (nimi)
 
 constraint FK_elokuva_genre_avain
-	foreign key (genre_avain) references genre(avain),
+
+foreign key (genre_avain) references genre(avain),
 
 constraint FK_elokuva_henkilo_avain
-	foreign key (henkilo_avain) references henkilo(avain)
+
+foreign key (henkilo_avain) references henkilo(avain)
 
 );
 
