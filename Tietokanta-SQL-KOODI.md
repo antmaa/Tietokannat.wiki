@@ -79,6 +79,7 @@ Create table dbo.Studio
 ******
 
 Create table dbo.henkilo
+
 (avain int identity (1,1) not null,
 
 Nimi nvarchar(50) not null,
@@ -97,8 +98,8 @@ constraint UQ_henkilo_syntymaaika unique (syntymaaika)
 *****
 
 Create table dbo.toimenkuva
-(
-avain int identity (1,1) not null,
+
+(avain int identity (1,1) not null,
 
 koodi nvarchar(1) not null,
 
