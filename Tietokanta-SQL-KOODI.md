@@ -75,3 +75,31 @@ Create table dbo.Studio
  );
 
  --drop table dbo.Studio
+
+******
+
+Create table dbo.henkilo
+(avain int identity (1,1) not null,
+Nimi nvarchar(50) not null,
+Sukunimi nvarchar(50) not null,
+syntymaaika date not null,
+
+constraint PK_henkilo_avain primary key (avain),
+constraint UQ_henkilo_syntymaaika unique (syntymaaika)
+);
+--drop table dbo.henkilo
+
+*****
+
+Create table dbo.toimenkuva
+(
+avain int identity (1,1) not null,
+koodi nvarchar(1) not null,
+nimike nvarchar(20) not null,
+selite nvarchar(255) null,
+
+constraint PK_toimenkuva_avain primary key (avain),
+constraint UQ_toimenkuva_koodi unique (koodi),
+constraint UQ_toimenkuva_nimike unique (nimike)
+);
+--drop table dbo.toimenkuva
